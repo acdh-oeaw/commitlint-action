@@ -1,0 +1,7 @@
+onlyBuiltDependencies:
+  - simple-git-hooks
+  - unrs-resolver
+
+shellEmulator: true
+
+strictDepBuilds: true

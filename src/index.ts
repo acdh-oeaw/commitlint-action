@@ -44,7 +44,9 @@ async function run() {
 
 		report.isValid &&= result.valid;
 
-		if (result.errors.length === 0 && result.warnings.length === 0) continue;
+		if (result.errors.length === 0 && result.warnings.length === 0) {
+			continue;
+		}
 
 		report.messages.push(
 			[
